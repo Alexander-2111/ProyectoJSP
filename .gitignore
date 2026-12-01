@@ -1,0 +1,13 @@
+# Archivos compilados
+build/
+target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
